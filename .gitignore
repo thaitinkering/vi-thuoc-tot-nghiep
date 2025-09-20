@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.build/
+dist/
+
+# Env
+.venv/
+venv/
+*.venv/
+.vi-thuoc-tot-nghiep-venv/
+
+# Dữ liệu nặng
+runs/
+datasets/
+models/
+*.pt
+*.onnx
+
+# Tools
+platform-tools-latest-windows/
+.vscode/
+.idea/
